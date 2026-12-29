@@ -2,6 +2,8 @@
 
 A personal portfolio built with React and Vite.
 
+Live site: https://surajpict.github.io/suraj-somani-portfolio/
+
 ## Run locally
 
 ```bash
