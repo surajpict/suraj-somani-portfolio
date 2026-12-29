@@ -302,8 +302,9 @@ function App() {
           <p className="footer-note">Full-stack engineering, fintech, and AI-assisted development.</p>
         </div>
         <div className="contact-details">
-          <a href="mailto:somanisuraj@gmail.com"><span>Email</span><strong>somanisuraj@gmail.com</strong><Arrow /></a>
-          <a href="tel:+919421155544"><span>Phone</span><strong>+91 94211 55544</strong><Arrow /></a>
+          <a href="mailto:surajsomanicontact@gmail.com"><span>Email</span><strong>surajsomanicontact@gmail.com</strong><Arrow /></a>
+        </div>
+        <div className="social-links" aria-label="Professional profiles">
           <a href="https://www.linkedin.com/in/surajsomani" target="_blank" rel="noreferrer"><span>Professional profile</span><strong>LinkedIn</strong><Arrow /></a>
           <a href="https://github.com/surajpict" target="_blank" rel="noreferrer"><span>Code and projects</span><strong>GitHub</strong><Arrow /></a>
         </div>
